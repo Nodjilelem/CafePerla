@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Perla - Espace client</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 font-sans">
+
+<!-- Navbar sticky -->
+<header class="bg-yellow-700 text-white shadow-md fixed w-full z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-xl font-bold">Café Perla</h1>
+    <nav class="space-x-4">
+      <a href="index.html" class="hover:text-gray-200 transition-colors">Accueil</a>
+      <a href="apropos.html" class="hover:text-gray-200 transition-colors">À propos</a>
+      <a href="produits.html" class="hover:text-gray-200 transition-colors">Produits</a>
+      <a href="promotions.html" class="hover:text-gray-200 transition-colors">Promotions</a>
+      <a href="galerie.html" class="hover:text-gray-200 transition-colors">Galerie</a>
+      <a href="contact.html" class="hover:text-gray-200 transition-colors">Contact</a>
+      <a href="espace-client.html" class="hover:text-gray-200 transition-colors">Espace client</a>
+    </nav>
+  </div>
+</header>
+
+<div class="h-20"></div> <!-- espace navbar -->
+
+<section class="max-w-6xl mx-auto p-6 mt-6 bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow">
+  <h2 class="text-2xl font-bold mb-6 text-yellow-700">Espace Client</h2>
+
+  <!-- Informations personnelles -->
+  <div class="mb-6 p-4 bg-yellow-50 rounded-lg shadow-inner">
+    <h3 class="text-lg font-semibold mb-2">Informations personnelles</h3>
+    <p>Nom : [Nom du client]</p>
+    <p>Email : [email@example.com]</p>
+    <p>Téléphone : +235 XX XX XX XX</p>
+  </div>
+
+  <!-- Commandes en cours -->
+  <div class="mb-6">
+    <h3 class="text-lg font-semibold mb-2 text-yellow-700">Commandes en cours</h3>
+    <div class="overflow-x-auto">
+      <table class="min-w-full border border-gray-200 rounded-lg">
+        <thead class="bg-yellow-100">
+          <tr>
+            <th class="py-2 px-4 border">Commande</th>
+            <th class="py-2 px-4 border">Date</th>
+            <th class="py-2 px-4 border">Statut</th>
+            <th class="py-2 px-4 border">Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="hover:bg-yellow-50">
+            <td class="py-2 px-4 border">Commande #001</td>
+            <td class="py-2 px-4 border">12/09/2025</td>
+            <td class="py-2 px-4 border">En préparation</td>
+            <td class="py-2 px-4 border">5 000 FCFA</td>
+          </tr>
+          <tr class="hover:bg-yellow-50">
+            <td class="py-2 px-4 border">Commande #002</td>
+            <td class="py-2 px-4 border">15/09/2025</td>
+            <td class="py-2 px-4 border">Livrée</td>
+            <td class="py-2 px-4 border">3 500 FCFA</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Factures et devis -->
+  <div class="mb-6 p-4 bg-yellow-50 rounded-lg shadow-inner">
+    <h3 class="text-lg font-semibold mb-2">Factures & Devis</h3>
+    <ul class="list-disc ml-6">
+      <li>Facture #001 – 5 000 FCFA – 12/09/2025</li>
+      <li>Devis #A12 – 4 200 FCFA – 10/09/2025</li>
+    </ul>
+  </div>
+
+  <!-- Documents partagés -->
+  <div class="mb-6 p-4 bg-yellow-50 rounded-lg shadow-inner">
+    <h3 class="text-lg font-semibold mb-2">Documents partagés</h3>
+    <ul class="list-disc ml-6">
+      <li><a href="#" class="text-yellow-700 hover:underline">Menu produits PDF</a></li>
+      <li><a href="#" class="text-yellow-700 hover:underline">Règlement intérieur</a></li>
+    </ul>
+  </div>
+
+  <!-- Support / contact direct -->
+  <div class="mb-6 p-4 bg-yellow-50 rounded-lg shadow-inner">
+    <h3 class="text-lg font-semibold mb-2">Support client</h3>
+    <p>Email : support@cafeperla.com</p>
+    <p>Téléphone : +235 XX XX XX XX</p>
+    <p>Ou utilisez le formulaire <a href="contact.html" class="text-yellow-700 hover:underline">Contact</a></p>
+  </div>
+</section>
+
+</body>
+</html>

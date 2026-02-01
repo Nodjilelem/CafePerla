@@ -1,0 +1,17 @@
+/* style.css */
+
+/* Smooth scroll pour tous les liens internes */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Tu peux ajouter ici des overrides globaux si besoin */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f9fafb; /* léger gris clair, similaire à Tailwind bg-gray-50 */
+}
+
+/* Exemple: modifier l'apparence des liens hover globalement */
+a:hover {
+  color: #d97706; /* jaune foncé */
+}
